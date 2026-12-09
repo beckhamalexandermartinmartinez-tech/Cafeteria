@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portada | Cafetería Escolar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-accent"></span>
+                <h1>Cafetería Escolar</h1>
+            </div>
+           <nav class="nav-links">
+                <a href="portada.html" class="active">Portada</a>
+                <a href="producto.html">Productos</a>
+                <a href="ventas.html">Ventas</a>
+                <a href="envios.html">Envíos</a>
+                <a href="recibido.html">Recibido</a>
+                <a href="metodo%20de%20pago.html">Métodos de pago</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <section class="hero-card">
+            <span class="badge">Sistema de Gestión y Pedidos</span>
+            <h2>Bienvenido al portal de la Cafetería Escolar</h2>
+            <p>Consulta el menú disponible, realiza tus pedidos de forma ágil y gestiona tus comprobantes de pago sin filas.</p>
+            <div class="hero-actions">
+                <a href="producto.html" class="btn-primary">Explorar Productos</a>
+                <a href="metodo%20de%20pago.html" class="btn-secondary">Ver Métodos de Pago</a>
+            </div>
+        </section>
+
+        <section class="info-grid">
+            <article class="info-card">
+                <h3>1. Selección de Menú</h3>
+                <p>Revisa los alimentos y bebidas disponibles del día en la sección de productos.</p>
+            </article>
+            <article class="info-card">
+                <h3>2. Pago Seguro</h3>
+                <p>Elige entre efectivo, transferencia o tarjeta y genera tu ticket digital al instante.</p>
+            </article>
+            <article class="info-card">
+                <h3>3. Entrega Ágil</h3>
+                <p>Da seguimiento al estado de tu envío o recoge directamente en barra con tu folio.</p>
+            </article>
+        </section>
+    </main>
+
+    <button id="chat-toggle" class="chat-launcher" aria-label="Abrir asistente">
+        Asistente
+    </button>
+
+    <aside id="chat-widget" class="chat-box hidden">
+        <div class="chat-header">
+            <div>
+                <h4>Asistente Cafetería</h4>
+                <small>En línea</small>
+            </div>
+            <button id="chat-close" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-body">
+            <div class="msg bot">
+                Hola. Escribe palabras clave como <strong>menú</strong>, <strong>pagos</strong>, <strong>envíos</strong> o <strong>ticket</strong> para ayudarte.
+            </div>
+        </div>
+        <form id="chat-form" class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </aside>
+
+    <script src="index.scrip.js"></script>
+        <script src="coneccion.java.scrip.js"></script>
+</body>
+</html>

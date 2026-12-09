@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recibido | Cafetería Escolar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-accent"></span>
+                <h1>Cafetería Escolar</h1>
+            </div>
+                      <nav class="nav-links">
+                <a href="portada.html" class="active">Portada</a>
+                <a href="producto.html">Productos</a>
+                <a href="ventas.html">Ventas</a>
+                <a href="envios.html">Envíos</a>
+                <a href="recibido.html">Recibido</a>
+                <a href="metodo%20de%20pago.html">Métodos de pago</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="page-header">
+            <h2>Comprobante y Confirmación de Recibido</h2>
+            <p>Visualiza tu ticket digital oficial y confirma la recepción de tu pedido.</p>
+        </div>
+
+        <section class="ticket-box" id="ticket-recibido">
+            <div class="ticket-header">
+                <h3 style="color: var(--primary);">CAFETERÍA ESCOLAR</h3>
+                <small style="color: var(--text-muted);">Comprobante Digital de Pedido</small>
+            </div>
+            <div id="ticket-contenido">
+                <!-- Generado dinámicamente -->
+            </div>
+            <div style="margin-top: 20px; text-align: center;">
+                <button type="button" class="btn-primary" id="btn-confirmar-recibido" style="width: 100%;">Confirmar Pedido Recibido</button>
+            </div>
+        </section>
+    </main>
+
+    <button id="chat-toggle" class="chat-launcher" aria-label="Abrir asistente">
+        Asistente
+    </button>
+
+    <aside id="chat-widget" class="chat-box hidden">
+        <div class="chat-header">
+            <div>
+                <h4>Asistente Cafetería</h4>
+                <small>En línea</small>
+            </div>
+            <button id="chat-close" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-body">
+            <div class="msg bot">
+                Hola. Escribe palabras clave como <strong>menú</strong>, <strong>pagos</strong>, <strong>envíos</strong> o <strong>ticket</strong> para ayudarte.
+            </div>
+        </div>
+        <form id="chat-form" class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </aside>
+
+    <script src="index.scrip.js"></script>
+</body>
+</html>

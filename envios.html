@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Envíos | Cafetería Escolar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-accent"></span>
+                <h1>Cafetería Escolar</h1>
+            </div>
+          <nav class="nav-links">
+                <a href="portada.html" class="active">Portada</a>
+                <a href="producto.html">Productos</a>
+                <a href="ventas.html">Ventas</a>
+                <a href="envios.html">Envíos</a>
+                <a href="recibido.html">Recibido</a>
+                <a href="metodo%20de%20pago.html">Métodos de pago</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="page-header">
+            <h2>Gestión y Seguimiento de Envíos</h2>
+            <p>Programa la entrega en tu salón o consulta el estado de tu pedido en curso.</p>
+        </div>
+
+        <div class="two-col">
+            <section class="card">
+                <h3>Programar Entrega</h3>
+                <form id="form-envio" style="margin-top: 14px;">
+                    <div class="form-group">
+                        <label for="envio-nombre">Nombre del Alumno o Docente</label>
+                        <input type="text" id="envio-nombre" placeholder="Ej. Ana García" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="envio-lugar">Ubicación de Entrega</label>
+                        <select id="envio-lugar" required>
+                            <option value="Barra de Cafetería">Recoger en Barra de Cafetería</option>
+                            <option value="Edificio A - Salón 102">Edificio A </option>
+                            <option value="Edificio B - Laboratorio">Edificio B </option>
+                              <option value="Edificio C - Laboratorio">Edificio C </option>
+                            <option value="Sala de Maestros">Sala de Maestros</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="envio-hora">Horario Preferente</label>
+                        <input type="time" id="envio-hora" value="10:30" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Guardar Datos de Envío</button>
+                </form>
+            </section>
+
+            <section class="card">
+                <h3>Estado del Último Envío</h3>
+                <div id="estado-envio-box" style="margin-top: 14px;">
+                    <p>No hay envíos programados recientemente.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <button id="chat-toggle" class="chat-launcher" aria-label="Abrir asistente">
+        Asistente
+    </button>
+
+    <aside id="chat-widget" class="chat-box hidden">
+        <div class="chat-header">
+            <div>
+                <h4>Asistente Cafetería</h4>
+                <small>En línea</small>
+            </div>
+            <button id="chat-close" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-body">
+            <div class="msg bot">
+                Hola. Escribe palabras clave como <strong>menú</strong>, <strong>pagos</strong>, <strong>envíos</strong> o <strong>ticket</strong> para ayudarte.
+            </div>
+        </div>
+        <form id="chat-form" class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </aside>
+
+    <script src="index.scrip.js"></script>
+</body>
+</html>

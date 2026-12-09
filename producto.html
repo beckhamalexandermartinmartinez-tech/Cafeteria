@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Cafetería Escolar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-accent"></span>
+                <h1>Cafetería Escolar</h1>
+            </div>
+        <nav class="nav-links">
+                <a href="portada.html" class="active">Portada</a>
+                <a href="producto.html">Productos</a>
+                <a href="ventas.html">Ventas</a>
+                <a href="envios.html">Envíos</a>
+                <a href="recibido.html">Recibido</a>
+                <a href="metodo%20de%20pago.html">Métodos de pago</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="page-header">
+            <h2>Catálogo de Productos</h2>
+            <p>Selecciona los alimentos y bebidas que deseas agregar a tu orden.</p>
+        </div>
+
+        <div class="two-col">
+            <section class="products-grid" id="catalogo-productos">
+                <!-- Renderizado dinámicamente por script.js -->
+            </section>
+
+            <aside class="card" style="height: fit-content;">
+                <h3>Resumen de Orden</h3>
+                <p style="margin-bottom: 14px;">Artículos seleccionados:</p>
+                <div id="lista-carrito" style="margin-bottom: 16px; font-size: 0.9rem;">
+                    <p style="color: var(--text-muted);">Aún no has agregado productos.</p>
+                </div>
+                <div class="ticket-total" style="margin-bottom: 16px;">
+                    <span>Total:</span>
+                    <span id="total-carrito">$0.00</span>
+                </div>
+                <a href="metodo%20de%20pago.html" class="btn-primary" style="width: 100%; text-align: center;" id="btn-proceder-pago">Continuar al Pago</a>
+                <button type="button" class="btn-secondary" style="width: 100%; margin-top: 8px;" id="btn-vaciar-carrito">Vaciar Orden</button>
+            </aside>
+        </div>
+    </main>
+
+    <button id="chat-toggle" class="chat-launcher" aria-label="Abrir asistente">
+        Asistente
+    </button>
+
+    <aside id="chat-widget" class="chat-box hidden">
+        <div class="chat-header">
+            <div>
+                <h4>Asistente Cafetería</h4>
+                <small>En línea</small>
+            </div>
+            <button id="chat-close" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-body">
+            <div class="msg bot">
+                Hola. Escribe palabras clave como <strong>menú</strong>, <strong>pagos</strong>, <strong>envíos</strong> o <strong>ticket</strong> para ayudarte.
+            </div>
+        </div>
+        <form id="chat-form" class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </aside>
+
+    <script src="index.scrip.js"></script>
+</body>
+</html>

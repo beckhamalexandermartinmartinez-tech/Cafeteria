@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas | Cafetería Escolar</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-accent"></span>
+                <h1>Cafetería Escolar</h1>
+            </div>
+      <nav class="nav-links">
+                <a href="portada.html" class="active">Portada</a>
+                <a href="producto.html">Productos</a>
+                <a href="ventas.html">Ventas</a>
+                <a href="envios.html">Envíos</a>
+                <a href="recibido.html">Recibido</a>
+                <a href="metodo%20de%20pago.html">Métodos de pago</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-wrapper">
+        <div class="page-header">
+            <div>
+                <h2>Historial y Registro de Ventas</h2>
+                <p>Marca pedidos como entregados o elimina registros del historial.</p>
+            </div>
+            <button type="button" class="btn-danger-outline" id="btn-borrar-todo-ventas">
+                Borrar Todo el Historial
+            </button>
+        </div>
+
+        <section class="info-grid" style="margin-bottom: 24px;">
+            <article class="info-card">
+                <h3>Ventas Totales</h3>
+                <p id="stat-total-ventas" style="font-size: 1.6rem; font-weight: 700; color: var(--text-main);">$0.00</p>
+            </article>
+            <article class="info-card">
+                <h3>Pedidos Registrados</h3>
+                <p id="stat-total-pedidos" style="font-size: 1.6rem; font-weight: 700; color: var(--text-main);">0</p>
+            </article>
+            <article class="info-card">
+                <h3>Entregados</h3>
+                <p id="stat-total-entregados" style="font-size: 1.6rem; font-weight: 700; color: var(--success);">0</p>
+            </article>
+        </section>
+
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Folio</th>
+                        <th>Cliente</th>
+                        <th>Detalle</th>
+                        <th>Método de Pago</th>
+                        <th>Total</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-ventas">
+                    <!-- Cargado por script.js -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <button id="chat-toggle" class="chat-launcher" aria-label="Abrir asistente">
+        Asistente
+    </button>
+
+    <aside id="chat-widget" class="chat-box hidden">
+        <div class="chat-header">
+            <div>
+                <h4>Asistente Cafetería</h4>
+                <small>En línea</small>
+            </div>
+            <button id="chat-close" class="close-btn">&times;</button>
+        </div>
+        <div id="chat-messages" class="chat-body">
+            <div class="msg bot">
+                Hola. Escribe palabras clave como <strong>menú</strong>, <strong>pagos</strong>, <strong>envíos</strong> o <strong>ticket</strong> para ayudarte.
+            </div>
+        </div>
+        <form id="chat-form" class="chat-footer">
+            <input type="text" id="chat-input" placeholder="Escribe tu consulta..." autocomplete="off" required>
+            <button type="submit">Enviar</button>
+        </form>
+    </aside>
+
+    <script src="index.scrip.js"></script>
+</body>
+</html>
